@@ -69,3 +69,8 @@ Completed database structure, relationships, sample records, queries and reports
 ## Author
 
 Samkelo
+## Database Architecture Diagram
+
+This diagram provides a visual overview of the database structure, tables and relationships.
+
+[View Retail Sales Database Diagram](https://gitdiagram.com/samkelosilombo/Retail-Sales-Management-Database)
